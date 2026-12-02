@@ -21,8 +21,8 @@
 | **Phase 6** | **Bablu** | Onion Contour Geometry & Physical Diameter Estimation | `[ ] PENDING` |
 | **Phase 7** | **Chethan** | Configurable Rule-Based Grading Engine (`grading_rules.json`)| `[ ] PENDING` |
 | **Phase 8** | **Chethan** | Automated Digital PDF Quality Report Generator | `[ ] PENDING` |
-| **Phase 9** | **Gautam** | React Web Application with Dual-Input (Batch Upload + Live WebRTC Webcam) | `[ ] PENDING` |
-| **Phase 10** | **Gautam** | Human-in-the-Loop Review System & Real-Time Analytics UI (React) | `[ ] PENDING` |
+| **Phase 9** | **Gautam** | React Web Application with Dual-Input (Batch Upload + Live WebRTC Webcam) | `[x] DONE` |
+| **Phase 10** | **Gautam** | Human-in-the-Loop Review System & Real-Time Analytics UI (React) | `[x] DONE` |
 | **Phase 11** | **Rithvik Teja** | FastAPI REST API, Database & Media Storage Architecture (SQLAlchemy + Image Store) | `[ ] PENDING` |
 | **Phase 12** | **Rithvik Teja** | End-to-End System Integration (React + FastAPI + Vision), Testing & Final Evaluation | `[ ] PENDING` |
 
