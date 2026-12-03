@@ -44,3 +44,21 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# SQLite temporary files
+*.db-wal
+*.db-shm
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Generated media and reports
+data/storage/
+
+# Python test and cache files
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
