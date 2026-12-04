@@ -19,8 +19,8 @@ To ensure a structured, auditable, and collaborative development lifecycle, the 
 | **Phase 6** | **Bablu** | Onion Contour Geometry & Physical Diameter Estimation | `[ ] PENDING` |
 | **Phase 7** | **Chethan** | Configurable Rule-Based Grading Engine (`grading_rules.json`)| `[ ] PENDING` |
 | **Phase 8** | **Chethan** | Automated Digital PDF Quality Report Generator | `[ ] PENDING` |
-| **Phase 9** | **Gautam** | React Web Application with Dual-Input (Batch Upload + Live WebRTC Webcam) | `[ ] PENDING` |
-| **Phase 10** | **Gautam** | Human-in-the-Loop Review System & Real-Time Analytics UI (React) | `[ ] PENDING` |
+| **Phase 9** | **Gautam** | React Web Application with Dual-Input (Batch Upload + Live WebRTC Webcam) | `[x] DONE` |
+| **Phase 10** | **Gautam** | Human-in-the-Loop Review System & Real-Time Analytics UI (React) | `[x] DONE` |
 | **Phase 11** | **Rithvik Teja** | FastAPI REST API, Database & Media Storage Architecture (SQLAlchemy + Image Store) | `[ ] PENDING` |
 | **Phase 12** | **Rithvik Teja** | End-to-End System Integration (React + FastAPI + Vision), Testing & Final Evaluation | `[ ] PENDING` |
 
@@ -256,9 +256,9 @@ To ensure a structured, auditable, and collaborative development lifecycle, the 
   - `ImageUploader.jsx` & `WebcamCapture.jsx` components.
   - Interactive SVG/Canvas defect overlay rendering.
 * **Completion Checklist**:
-  - [ ] Drag-and-drop batch upload previews and dispatches images seamlessly.
-  - [ ] WebRTC webcam feed streams smoothly and captures crisp snapshot frames.
-  - [ ] Visual overlays cleanly render YOLO masks and millimeter size badges.
+  - [x] Drag-and-drop batch upload previews and dispatches images seamlessly.
+  - [x] WebRTC webcam feed streams smoothly and captures crisp snapshot frames.
+  - [x] Visual overlays cleanly render YOLO masks and millimeter size badges.
 
 #### 🔹 Phase 10: Human-in-the-Loop Review System & Real-Time Analytics UI (React)
 * **Objective**: Provide an interactive manual review workflow for low-confidence predictions, real-time analytics charts, and report triggering.
@@ -274,9 +274,9 @@ To ensure a structured, auditable, and collaborative development lifecycle, the 
   - `HumanReviewModal.jsx` and `AnalyticsDashboard.jsx` components in `frontend/src/components/`.
   - Dynamic client-side state management for live re-grading.
 * **Completion Checklist**:
-  - [ ] Low-confidence cases clearly highlighted with manual override controls.
-  - [ ] Real-time updates reflect inspector overrides across all charts and summary cards.
-  - [ ] One-click PDF report download functional from the UI.
+  - [x] Low-confidence cases clearly highlighted with manual override controls.
+  - [x] Real-time updates reflect inspector overrides across all charts and summary cards.
+  - [x] One-click PDF report download functional from the UI.
 
 ---
 
