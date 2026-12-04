@@ -44,3 +44,10 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+# Datasets & Runtime Storage (keep .gitkeep placeholders)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/storage/
