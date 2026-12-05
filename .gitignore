@@ -64,3 +64,5 @@ data/storage/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+
+!models/weights/best.pt
