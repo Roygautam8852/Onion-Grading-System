@@ -13,8 +13,8 @@
 
 | Phase | Assigned Student | Phase Title | Status |
 | :---: | :--- | :--- | :---: |
-| **Phase 1** | **Ajay** | System Specs, Environment Setup & Base Architecture | `[ ] PENDING` |
-| **Phase 2** | **Ajay** | Dataset Collection Protocol & Labeling Standard | `[ ] PENDING` |
+| **Phase 1** | **Ajay** | System Specs, Environment Setup & Base Architecture | `[X] Done` |
+| **Phase 2** | **Ajay** | Dataset Collection Protocol & Labeling Standard | `[X] Done` |
 | **Phase 3** | **Ameg** | Dataset Annotation, Augmentation & Partitioning | `[ ] PENDING` |
 | **Phase 4** | **Ameg** | YOLO Instance Segmentation Training & Weights (`best.pt`) | `[ ] PENDING` |
 | **Phase 5** | **Bablu** | Reference Marker Detection & Pixel-to-mm Calibration | `[ ] PENDING` |
