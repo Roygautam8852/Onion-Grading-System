@@ -11,17 +11,17 @@ To ensure a structured, auditable, and collaborative development lifecycle, the 
 
 | Phase | Assigned Student | Phase Title | Status |
 | :---: | :--- | :--- | :---: |
-| **Phase 1** | **Ajay** | System Specs, Environment Setup & Base Architecture | `[ ] PENDING` |
-| **Phase 2** | **Ajay** | Dataset Collection Protocol & Labeling Standard | `[ ] PENDING` |
-| **Phase 3** | **Ameg** | Dataset Annotation, Augmentation & Partitioning | `[ ] PENDING` |
-| **Phase 4** | **Ameg** | YOLO Instance Segmentation Training & Weights (`best.pt`) | `[ ] PENDING` |
+| **Phase 1** | **Ajay** | System Specs, Environment Setup & Base Architecture | `[x] DONE` |
+| **Phase 2** | **Ajay** | Dataset Collection Protocol & Labeling Standard | `[x] DONE` |
+| **Phase 3** | **Ameg** | Dataset Annotation, Augmentation & Partitioning | `[x] DONE` |
+| **Phase 4** | **Ameg** | YOLO Instance Segmentation Training & Weights (`best.pt`) | `[x] DONE` |
 | **Phase 5** | **Bablu** | Reference Marker Detection & Pixel-to-mm Calibration | `[ ] PENDING` |
 | **Phase 6** | **Bablu** | Onion Contour Geometry & Physical Diameter Estimation | `[ ] PENDING` |
 | **Phase 7** | **Chethan** | Configurable Rule-Based Grading Engine (`grading_rules.json`)| `[ ] PENDING` |
 | **Phase 8** | **Chethan** | Automated Digital PDF Quality Report Generator | `[ ] PENDING` |
 | **Phase 9** | **Gautam** | React Web Application with Dual-Input (Batch Upload + Live WebRTC Webcam) | `[x] DONE` |
 | **Phase 10** | **Gautam** | Human-in-the-Loop Review System & Real-Time Analytics UI (React) | `[x] DONE` |
-| **Phase 11** | **Rithvik Teja** | FastAPI REST API, Database & Media Storage Architecture (SQLAlchemy + Image Store) | `[ ] PENDING` |
+| **Phase 11** | **Rithvik Teja** | FastAPI REST API, Database & Media Storage Architecture (SQLAlchemy + Image Store) | `[x] DONE` |
 | **Phase 12** | **Rithvik Teja** | End-to-End System Integration (React + FastAPI + Vision), Testing & Final Evaluation | `[ ] PENDING` |
 
 ---
@@ -89,10 +89,10 @@ To ensure a structured, auditable, and collaborative development lifecycle, the 
   - Initialized repository structure with `.gitkeep` placeholders.
   - Complete `ARCHITECTURE.md`.
 * **Completion Checklist**:
-  - [ ] Virtual environment installs all Python packages without conflict.
-  - [ ] Node environment runs Vite build cleanly.
-  - [ ] Directory layout matches project blueprint.
-  - [ ] Base architecture specification completed.
+  - [x] Virtual environment installs all Python packages without conflict.
+  - [x] Node environment runs Vite build cleanly.
+  - [x] Directory layout matches project blueprint.
+  - [x] Base architecture specification completed.
 
 #### 🔹 Phase 2: Dataset Collection Protocol & Labeling Standard
 * **Objective**: Define rigorous data collection guidelines and annotation conventions for consistent dataset creation.
@@ -109,8 +109,8 @@ To ensure a structured, auditable, and collaborative development lifecycle, the 
 * **Deliverables**:
   - Master dataset guide: `DATASET_GUIDELINES.md`.
 * **Completion Checklist**:
-  - [ ] All 4 defect classes clearly documented with boundary standards.
-  - [ ] Dataset partitioning ratio locked (70% Train, 15% Val, 15% Test).
+  - [x] All 4 defect classes clearly documented with boundary standards.
+  - [x] Dataset partitioning ratio locked (70% Train, 15% Val, 15% Test).
 
 ---
 
@@ -131,8 +131,8 @@ To ensure a structured, auditable, and collaborative development lifecycle, the 
   - Fully annotated YOLO segmentation dataset in `data/processed/`.
   - Dataset configuration file: `data/processed/data.yaml`.
 * **Completion Checklist**:
-  - [ ] Balanced representation across Healthy, Damaged, Rotten, and Sprouted classes.
-  - [ ] Label polygons verified for precision without background bleed.
+  - [x] Balanced representation across Healthy, Damaged, Rotten, and Sprouted classes.
+  - [x] Label polygons verified for precision without background bleed.
 
 #### 🔹 Phase 4: YOLO Instance Segmentation Training & Weights (`best.pt`)
 * **Objective**: Train a state-of-the-art YOLO segmentation model, evaluate convergence, and export production model weights.
@@ -150,8 +150,8 @@ To ensure a structured, auditable, and collaborative development lifecycle, the 
   - Inference module: `src/ai/yolo_detector.py`.
   - Training log report and confusion matrix graphic in `docs/`.
 * **Completion Checklist**:
-  - [ ] Model achieves $mAP_{50} \ge 0.85$ on validation set.
-  - [ ] Inference speed $< 50\text{ ms}$ per frame on GPU / $< 200\text{ ms}$ on CPU.
+  - [x] Model achieves $mAP_{50} \ge 0.85$ on validation set.
+  - [x] Inference speed $< 50\text{ ms}$ per frame on GPU / $< 200\text{ ms}$ on CPU.
 
 ---
 
@@ -307,9 +307,9 @@ To ensure a structured, auditable, and collaborative development lifecycle, the 
   - Database schema & connection: `src/database/models.py`, `src/database/connection.py`, `src/database/db_service.py`.
   - Media storage manager: `src/storage/image_store.py`.
 * **Completion Checklist**:
-  - [ ] All inspection sessions, bulb measurements, and images automatically indexed with SHA-256 hashes.
-  - [ ] API endpoints respond reliably with complete OpenAPI Swagger documentation at `/docs`.
-  - [ ] Zero database bloat by keeping heavy image binaries in dedicated storage rather than SQL BLOBs.
+  - [x] All inspection sessions, bulb measurements, and images automatically indexed with SHA-256 hashes.
+  - [x] API endpoints respond reliably with complete OpenAPI Swagger documentation at `/docs`.
+  - [x] Zero database bloat by keeping heavy image binaries in dedicated storage rather than SQL BLOBs.
 
 #### 🔹 Phase 12: End-to-End Pipeline Integration, Testing & Final Evaluation
 * **Objective**: Wire all individual teammate modules into a seamless decoupled application, conduct benchmark evaluations, and prepare presentation artifacts.

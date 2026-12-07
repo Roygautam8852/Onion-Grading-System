@@ -13,17 +13,17 @@
 
 | Phase | Assigned Student | Phase Title | Status |
 | :---: | :--- | :--- | :---: |
-| **Phase 1** | **Ajay** | System Specs, Environment Setup & Base Architecture | `[X] Done` |
-| **Phase 2** | **Ajay** | Dataset Collection Protocol & Labeling Standard | `[X] Done` |
-| **Phase 3** | **Ameg** | Dataset Annotation, Augmentation & Partitioning | `[ ] PENDING` |
-| **Phase 4** | **Ameg** | YOLO Instance Segmentation Training & Weights (`best.pt`) | `[ ] PENDING` |
+| **Phase 1** | **Ajay** | System Specs, Environment Setup & Base Architecture | `[x] DONE` |
+| **Phase 2** | **Ajay** | Dataset Collection Protocol & Labeling Standard | `[x] DONE` |
+| **Phase 3** | **Ameg** | Dataset Annotation, Augmentation & Partitioning | `[x] DONE` |
+| **Phase 4** | **Ameg** | YOLO Instance Segmentation Training & Weights (`best.pt`) | `[x] DONE` |
 | **Phase 5** | **Bablu** | Reference Marker Detection & Pixel-to-mm Calibration | `[ ] PENDING` |
 | **Phase 6** | **Bablu** | Onion Contour Geometry & Physical Diameter Estimation | `[ ] PENDING` |
 | **Phase 7** | **Chethan** | Configurable Rule-Based Grading Engine (`grading_rules.json`)| `[ ] PENDING` |
 | **Phase 8** | **Chethan** | Automated Digital PDF Quality Report Generator | `[ ] PENDING` |
 | **Phase 9** | **Gautam** | React Web Application with Dual-Input (Batch Upload + Live WebRTC Webcam) | `[x] DONE` |
 | **Phase 10** | **Gautam** | Human-in-the-Loop Review System & Real-Time Analytics UI (React) | `[x] DONE` |
-| **Phase 11** | **Rithvik Teja** | FastAPI REST API, Database & Media Storage Architecture (SQLAlchemy + Image Store) | `[ ] PENDING` |
+| **Phase 11** | **Rithvik Teja** | FastAPI REST API, Database & Media Storage Architecture (SQLAlchemy + Image Store) | `[x] DONE` |
 | **Phase 12** | **Rithvik Teja** | End-to-End System Integration (React + FastAPI + Vision), Testing & Final Evaluation | `[ ] PENDING` |
 
 ---
